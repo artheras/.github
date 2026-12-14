@@ -7,7 +7,7 @@ then use fixtures, mock accounts or a disposable repository for the checks below
 | Repository | Responsibility | First useful check |
 | --- | --- | --- |
 | [aria-code](https://github.com/artheras/aria-code) | Primary terminal app, local/provider model configuration, file and command approval | After installing, run `aria --version`. Try a harmless change in a throwaway repository, inspect its diff, and decline the first write request to practice the approval flow. Model-backed tasks require a configured provider even though the CLI starts without one. |
-| [aria-code-web](https://github.com/artheras/aria-code-web) | Static product site and interactive walkthrough, not an API | Run `python3 -m http.server 4173 --bind 127.0.0.1 --directory dist` and try Request → Diff → Approve → Tests. The site uses an illustrative task and does not call a model. |
+| [Aria Code browser demo](https://aria-code-web.vercel.app/#demo) | Public interactive walkthrough, not an API or source repository | Run `python3 -m http.server 4173 --bind 127.0.0.1 --directory dist` and try Request → Diff → Approve → Tests. The site uses an illustrative task and does not call a model. |
 | [financial-service](https://github.com/artheras/financial-service) | Read-only financial calculations, disclosure evidence and optional source connectors | Install in its own Python environment. Start the stdio server and call `financial_service_info`, then use supplied figures with `financial_analyze_statements`. No model key needed, and leave networking and broker access off for the first check. |
 | [skills](https://github.com/artheras/skills) | Portable domain workflows, examples and scripts; not a hosted runtime | After installing the package run `aria-skills doctor`; then run the point-in-time demo in the organization profile. Installing a skill does not grant the host any connector permissions. |
 | [evals](https://github.com/artheras/evals) | Public fixtures, graders and run summaries | Run `aria-evals validate` after installing; validation checks the catalog, not model performance. Treat public tasks as regression examples, not a blind benchmark. |
@@ -18,6 +18,8 @@ then use fixtures, mock accounts or a disposable repository for the checks below
 | [healthcare-service](https://github.com/artheras/healthcare-service) | Public-literature workspace; not a clinical-record or diagnosis system | Use a new project directory and run its local MCP tests without network or patient data. Verify a draft persists after restart and a separate project cannot see it. |
 | [aria-live-studio](https://github.com/artheras/aria-live-studio) | Twitch stream dashboard, approvals and OBS overlay | On a disposable clone, run `npm ci`, `npm test` and `npm run build`. Use the mock workflow before connecting Twitch. Running or testing locally does not require a hosting provider. |
 | [.github](https://github.com/artheras/.github) | Organization profile, repository map and contributor guidance | Read the profile links and keep this table in sync with repository names and entry points. This repository hosts no application service. |
+
+> For open-source publication, dataset ownership and release-gating holdouts, see [evaluation and training boundaries](evaluation-data-boundaries.md).
 
 ## Preserve the boundaries between repositories
 

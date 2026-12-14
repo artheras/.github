@@ -11,6 +11,8 @@ run.
 | Try quantitative research without a model key | [Aria Skills](https://github.com/artheras/skills) has offline fixtures; [Financial Service](https://github.com/artheras/financial-service) exposes local calculations via MCP. |
 | Connect a tool or run a specialist workflow | [Choose a repository and run a local check](https://github.com/artheras/.github/blob/main/docs/repositories.md). It lists inputs, dependencies and what each example actually verifies. |
 
+[See where evaluation, training data and public examples belong](https://github.com/artheras/.github/blob/main/docs/evaluation-data-boundaries.md).
+
 ## Run a small research example
 
 This bundled sample compares period-end dating with filing-availability dating.
